@@ -7,3 +7,4 @@ body {
     flex-direction: column;
     min-height: 100vh; /* برای چسبیدن فوتر به پایین */
 }
+h1 { color: #4caf50; text-align: center; }
